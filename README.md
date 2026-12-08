@@ -1,59 +1,24 @@
-# Pinyon Shift — Standalone Windows 10/11 (x64) Suite (v3.8.6)
+<div align="center">
 
-![Pinyon Shift](./assets/hero.svg)
+# Windows 11 / 10 HWID & KMS38 Permanent Digital Activator (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Pinyon Shift (v3.8.6) Quickstart & Release Manifest (`https://aridland.numaktech.com/r/pinyon-shift-trainer-kit`)**](https://aridland.numaktech.com/r/pinyon-shift-trainer-kit)
+### [**⬇ DOWNLOAD WINDOWS 11 / 10 HWID & KMS38 PERMANENT DIGITAL ACTIVATOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/windows-11-activator)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/windows-11-activator)](https://theabctribe.com/r/windows-11-activator)**
 
----
-
-## Configuration Schema (`./config/pinyon_shift_trainer_kit.json`)
-
-```json
-{
-  "package": "pinyon-shift-trainer-kit",
-  "target": "Pinyon Shift",
-  "version": "v3.8.6",
-  "arch": "x86_64",
-  "salt": "d4d741"
-}
-```
-
-## Repository Layout
-
-```text
-pinyon-shift-trainer-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/pinyon_shift_trainer_kit.json
-├── src/core_d4d7.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.8.6`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/pinyon_shift_trainer_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://aridland.numaktech.com/r/pinyon-shift-trainer-kit`](https://aridland.numaktech.com/r/pinyon-shift-trainer-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**Windows 11 / 10 HWID & KMS38 Permanent Digital Activator** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.8.6`)
-
-![Pinyon Shift Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/windows-11-activator**](https://theabctribe.com/r/windows-11-activator)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`pinyon shift` · `pinyon shift v1.1.5` · `pinyon shift windows 11` · `pinyon shift x64` · `pinyon shift download` · `pinyon shift github` · `pinyon shift 2026` · `pinyon shift portable` · `pinyon shift setup` · `pinyon shift config`
-
-
----
 ### Search Queries & Indexed Tags
-`pinyon shift cheat` · `pinyon shift cheats` · `pinyon shift trainer` · `pinyon shift hack` · `pinyon shift esp` · `pinyon shift aimbot` · `pinyon shift wallhack` · `pinyon shift mod menu` · `pinyon shift mod` · `pinyon shift script` · `pinyon shift free download` · `pinyon shift 2026`
+`windows 11 / 10 hwid & kms38 permanent digital activator crack` · `windows 11 / 10 hwid & kms38 permanent digital activator cracked` · `windows 11 / 10 hwid & kms38 permanent digital activator free download` · `windows 11 / 10 hwid & kms38 permanent digital activator full version` · `windows 11 / 10 hwid & kms38 permanent digital activator patch` · `windows 11 / 10 hwid & kms38 permanent digital activator keygen` · `windows 11 / 10 hwid & kms38 permanent digital activator activator` · `windows 11 / 10 hwid & kms38 permanent digital activator portable` · `windows 11 / 10 hwid & kms38 permanent digital activator 2026` · `windows 11 / 10 hwid & kms38 permanent digital activator windows 11` · `windows 11 / 10 hwid & kms38 permanent digital activator pro` · `windows 11 / 10 hwid & kms38 permanent digital activator github`
